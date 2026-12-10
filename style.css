@@ -28,7 +28,7 @@ nav a {
 .dashboard-button {
     width: auto;
     margin-top: 0;
-    background-color: transparent;
+    background-color: seagreen;
     color: darkslategray;
     border: 1.5px solid darkslategray;
     border-radius: 20px;
