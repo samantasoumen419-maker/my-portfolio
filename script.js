@@ -1,16 +1,10 @@
-document.addEventListener("DOMContentLoaded", function() {
+function showMessage(event) {
 
-    let form = document.querySelector("#contactForm");
+    event.preventDefault();
 
-    form.addEventListener("submit", function(event) {
+    let name = document.getElementById("name").value;
 
-        event.preventDefault();
+    document.getElementById("output").textContent =
+        "Thanks, " + name + "! I will reply soon.";
 
-        let name = document.querySelector("#name").value;
-
-        document.querySelector("#output").textContent =
-            "Thanks, " + name + "! I will reply soon.";
-
-    });
-
-});
+}
